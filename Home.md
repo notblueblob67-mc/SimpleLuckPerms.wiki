@@ -2,10 +2,10 @@
 Welcome to the SimpleLuckPerms GitHub Page! Here, you can report bugs in the Issues Tab, read about the permission nodes, commands, how to use the Skript and more!
 
 ### Where to post:
-* Post bug reports/suggestions here.
-* Rate our Skript here.
-* Discuss our Skript here.
-* Check out the official LuckPerms Plugin here.
-* Our Spigot Page
+* [Post bug reports/suggetions here.](https://github.com/notblueblob67-mc/SimpleLuckPerms/issues)
+* [Rate our Skript here.](https://www.spigotmc.org/resources/simplelp.72115/reviews)
+* [Discuss our Skript here.](https://www.spigotmc.org/threads/simplelp.400535/)
+* [Check out the official LuckPerms Plugin here.](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/)
+* [Visit our Spigot Page here.](https://www.spigotmc.org/resources/simplelp.72115/)
 
 Make sure to keep up-to-date with our Skript and LuckPerms to maximize your experience and enhance with your experience with great updates!
