@@ -1,1 +1,0 @@
-SLP is a simple, easy-to-configure Skript to help out with the tricky plugin, LuckPerms!
