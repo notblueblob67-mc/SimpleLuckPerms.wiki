@@ -10,4 +10,5 @@ This page is a simple how to of how to set up our Skript. No, this page does not
 7. Place it in the "scripts" folder.
 8. Finally, run the command /sk reload all to reload the folder.
 9. Unless any errors occur, you'll be good to go to start using our Skript (assuming you've also installed the actual LuckPerms Plugin.
+
 Follow this steps correctly to work our Skript on **_YOUR_** Minecraft Server!
