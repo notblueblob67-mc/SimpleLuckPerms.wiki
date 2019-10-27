@@ -1,2 +1,2 @@
 ### Permission Nodes
-* slp.*
+* slp.* │ Gives access to all SimpleLuckPerms Commands. **PLEASE NOTE: For this Skript to work, you must give the player you want to have access to LuckPerms and SLP either OP or the specified LuckPerms permissions as well as this node.**
