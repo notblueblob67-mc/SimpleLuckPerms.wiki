@@ -1,0 +1,2 @@
+### Permission Nodes
+* slp.*
